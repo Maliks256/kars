@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Karsan Bergerak ❤️</title>
+    <style>
+        /* Pengaturan Dasar dan Latar Belakang */
+        body {
+            background-color: #ffc0cb; /* Pink Pastel */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            overflow: hidden; /* Mencegah scroll saat animasi */
+            font-family: 'Arial', sans-serif;
+        }
+
+        /* Kontainer Utama untuk Teks dan Hati */
+        .text-container {
+            display: flex;
+            align-items: center;
+            font-size: 5rem; /* Ukuran teks besar */
+            font-weight: bold;
+            color: #8b0000; /* Merah gelap untuk kontras */
+            position: relative;
+            /* Menerapkan animasi gerakan 'slide' pada kontainer */
+            animation: slide 10s linear infinite alternate;
+        }
+
+        /* Animasi Gerakan 'slide' */
+        @keyframes slide {
+            0% {
+                transform: translateX(-30vw); /* Mulai dari luar kiri */
+            }
+            100% {
+                transform: translateX(30vw); /* Bergerak ke luar kanan */
+            }
+        }
+
+        /* Styling Simbol Hati */
+        .heart {
+            color: #ff4500; /* Merah oranye cerah */
+            margin: 0 20px;
+            /* Menerapkan animasi 'pulse' (denyutan) pada hati */
+            animation: pulse 1s ease-in-out infinite;
+        }
+
+        /* Animasi Denyutan 'pulse' */
+        @keyframes pulse {
+            0% {
+                transform: scale(1);
+            }
+            50% {
+                transform: scale(1.2); /* Membesar */
+            }
+            100% {
+                transform: scale(1); /* Kembali normal */
+            }
+        }
+
+        /* Styling untuk Teks "Karsan" */
+        .karsan {
+            /* Menerapkan animasi 'color-change' pada teks */
+            animation: color-change 5s infinite alternate;
+            text-shadow: 4px 4px 6px rgba(0, 0, 0, 0.3); /* Efek bayangan */
+        }
+
+        /* Animasi Perubahan Warna Teks */
+        @keyframes color-change {
+            0% {
+                color: #8b0000; /* Merah Tua */
+            }
+            50% {
+                color: #ff69b4; /* Pink Terang */
+            }
+            100% {
+                color: #dc143c; /* Crimson */
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="text-container">
+        <span class="karsan">Karsan</span>
+        <span class="heart">❤️</span>
+    </div>
+
+</body>
+</html>
